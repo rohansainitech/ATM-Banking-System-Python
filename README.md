@@ -19,7 +19,7 @@ users to withdraw money after verifying all credentials.
 
 ## How to Run
 1. Clone the repository
-2. Make sure `rohan.json` and `ATM.py` are in the same folder
+2. Make sure `rohan.json` and `ATM.ipynb` are in the same folder
 3. Run the program:
    ```bash
-   python ATM.py
+   python ATM.ipynb
